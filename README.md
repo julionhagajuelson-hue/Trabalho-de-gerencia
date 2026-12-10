@@ -20,6 +20,4 @@ Projeto da disciplina de gerencia de configuração, para praticar controle de v
 - Site: https://julionhagajuelson-hue.github.io/Trabalho-de-gerencia
 - Repositório: https://github.com/julionhagajuelson-hue/Trabalho-de-gerencia
 
-## Como rodar localmente
-1. Clone o repositório: `git clone https://github.com/julionhagajuelson-hue/Trabalho-de-gerencia.git`
-2. Abra o `index.html` no navegador.
+
