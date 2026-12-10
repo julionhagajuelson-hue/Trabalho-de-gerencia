@@ -3,7 +3,7 @@
 ## Objetivo
 ___ (para que serve o site, em 2 ou 3 frases)
 
-Projeto da disciplina de ___ (nome da disciplina), para praticar controle de versão com Git e GitHub.
+Projeto da disciplina de gerencia de configuração, para praticar controle de versão com Git e GitHub.
 
 ## Contribuidores
 - Julio Nhaga - [@julionhagajuelson-hue](https://github.com/julionhagajuelson-hue)
@@ -13,7 +13,7 @@ Projeto da disciplina de ___ (nome da disciplina), para praticar controle de ver
 ## Tecnologias utilizadas
 - HTML
 - CSS
-- ___ (Bootstrap? JavaScript?)
+
 - Git e GitHub (GitHub Flow, conventional commits)
 
 ## Links
